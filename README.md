@@ -5,11 +5,14 @@ This repository contains three practical Security Operations Center (SOC) invest
 These projects demonstrate my learning experience in security monitoring, log analysis, threat detection, and incident investigation.
 # Investigation Reports
 # SOC_1
-Phishing attack on finance department (https://github.com/thuyahtuttin-tarco/soc-investigation-case-studies/blob/main/SOC_1pdf)
+Phishing attack on finance department 
+[View investigation report](SOC_1.pdf)
 # SOC_2
 SQL injection attack on web server and linux system compromise
+[View investigation report](SOC_2.pdf)
 # SOC_3
 Domain compromise via phishing attack
+[View investigation report](SOC_3.pdf)
 # Skills and Technical Experiences
 - Security event investigation
 
