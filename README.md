@@ -12,11 +12,17 @@ SQL injection attack on web server and linux system compromise
 Domain compromise via phishing attack
 # Skills and Technical Experiences
 -Security event investigation
+
 -Log analysis and monitoring
+
 -Threat detection
+
 -Incident investigation
+
 -SIEM tools
+
 -Windows and Linux environments
+
 -Cybersecurity fundamentals
 # Project Purpose
 These investigations were conducted as part of my cybersecurity learning and practical development toward becoming a cybersecurity analyst.
